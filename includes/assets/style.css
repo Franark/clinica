@@ -1,0 +1,68 @@
+/* Estructura principal */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f6f9;
+  display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 270px;
+  height: 100vh;
+  background: #5c8a72;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding-top: 20px;
+  position: fixed;
+  left: 0;
+  top: 0;
+  box-shadow: 2px 0px 10px rgba(0, 0, 0, 0.2);
+  border-top-right-radius: 30px;
+  border-bottom-right-radius: 30px;
+  overflow: hidden;
+}
+
+.logo img {
+  width: 120px;
+  display: block;
+  margin: 0 auto 20px;
+}
+
+/* Menú */
+.menu {
+  list-style: none;
+  padding: 0;
+  width: 100%;
+}
+
+.menu li a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  padding: 15px 20px;
+  width: 100%;
+  transition: background 0.3s;
+  border-radius: 30px 0 0 30px;
+}
+
+.menu li a:hover, .menu li a.active {
+  background-color: white;
+  color: #5c8a72;
+  border-radius: 30px 0 0 30px;
+}
+
+/* Contenido */
+.content {
+  margin-left: 300px;
+  padding: 20px;
+  width: calc(100% - 300px);
+  background: white;
+  min-height: 100vh;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+

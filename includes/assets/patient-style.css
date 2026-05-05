@@ -1,0 +1,177 @@
+/* 
+  Estilos optimizados para la gestión de pacientes
+*/
+
+/* Contenedor principal */
+.patient-container {
+  max-width: 1100px; /* Se redujo el ancho */
+  margin: 20px auto;
+  padding: 15px;
+  background: #fff;
+  border-radius: 8px;
+  font-family: 'Roboto', sans-serif;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Título */
+.patient-container h2 {
+  margin-bottom: 15px;
+  font-size: 1.6rem;
+  color: #333;
+  font-weight: 600;
+}
+
+/* Formulario de búsqueda */
+.patient-container .search-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.patient-container .search-form input[type="text"] {
+  flex: 1;
+  padding: 8px;
+  border: 1.5px solid #ddd;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.patient-container .search-form input[type="text"]:focus {
+  border-color: #7E3AF2;
+}
+
+.patient-container .btn-search {
+  background-color: #7E3AF2;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 8px 12px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.patient-container .btn-search:hover {
+  background-color: #6e2be0;
+}
+
+/* Botón para agregar paciente */
+.patient-container .btn-add {
+  display: inline-block;
+  margin-bottom: 10px;
+  background-color: #28a745; 
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: background-color 0.3s;
+}
+
+.patient-container .btn-add:hover {
+  background-color: #218838;
+}
+
+/* Tabla */
+.patient-container .table-container {
+  overflow-x: auto;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.patient-container table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.patient-container thead {
+  background-color: #f4f5f7;
+}
+
+.patient-container th,
+.patient-container td {
+  text-align: left;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  font-size: 0.9rem;
+}
+
+.patient-container th {
+  font-weight: 600;
+  color: #555;
+}
+
+/* Ajustar el ancho de las columnas */
+.patient-container th:nth-child(1) { width: 5%; }   /* ID */
+.patient-container th:nth-child(2) { width: 10%; }  /* Fecha */
+.patient-container th:nth-child(3) { width: 10%; }  /* Estado */
+.patient-container th:nth-child(4) { width: 10%; }  /* Grupo Sanguíneo */
+.patient-container th:nth-child(5) { width: 12%; }  /* Alergias */
+.patient-container th:nth-child(6) { width: 12%; }  /* Medicación */
+.patient-container th:nth-child(7) { width: 12%; }  /* Antecedentes */
+.patient-container th:nth-child(8) { width: 14%; }  /* Acciones */
+
+/* Estados */
+.patient-container .status {
+  display: inline-block;
+  padding: 4px 6px;
+  border-radius: 10px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.patient-container .activo {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.patient-container .inactivo {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+/* Botones de acción */
+.patient-container .btn-action {
+  display: inline-block;
+  padding: 2px 8px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-decoration: none;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  color: #fff;
+  margin-right: 10px;
+}
+
+/* Botón "Ver" */
+.patient-container .btn-view {
+  background-color: #0d6efd;
+}
+
+.patient-container .btn-view:hover {
+  background-color: #0b5ed7;
+}
+
+/* Botón "Editar" */
+.patient-container .btn-edit {
+  background-color: #ffc107;
+  color: #333;
+}
+
+.patient-container .btn-edit:hover {
+  background-color: #e0a800;
+}
+
+/* Botón "Eliminar" */
+.patient-container .btn-delete {
+  background-color: #dc3545;
+}
+
+.patient-container .btn-delete:hover {
+  background-color: #bb2d3b;
+}
